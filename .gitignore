@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+.env.*
+.DS_Store
+tmp_sessions/
+sessions/
+nvidia_test_sessions*/
